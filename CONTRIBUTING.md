@@ -1,4 +1,4 @@
-# Contributing to polished-ui
+# Contributing to de-slop-UI-Package
 
 Thanks for considering a contribution. This is a small, opinionated bundle — the bar for what gets in is "removes a real AI tell, or polishes UI in a way that doesn't introduce new tells."
 

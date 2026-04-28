@@ -1,8 +1,10 @@
-# polished-ui
+# de-slop-UI-Package
 
 > Claude Code skills that strip the AI tells out of AI-generated UI and copy.
 
-AI-generated interfaces have fingerprints. Icon-in-a-colored-box. Color goo. Glass on everything. Three adjectives in every heading. Em-dashes in every other sentence. This is a small bundle of [Claude Code](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview) skills that find those fingerprints and remove them.
+AI-generated interfaces are easy to spot.
+
+Icon-in-a-colored-box. Color goo. Glass on everything. Three adjectives in every heading. Em-dashes in every other sentence. This is a small bundle of [Claude Code](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview) skills that find those fingerprints and remove them.
 
 ```
 $ /refine src/app/page.tsx
@@ -50,8 +52,8 @@ The full thesis: [`docs/philosophy.md`](./docs/philosophy.md).
 ## Quick demo
 
 ```bash
-git clone https://github.com/omarrns/polished-ui.git
-cd polished-ui/examples/demo-app
+git clone https://github.com/omarrns/de-slop-UI-Package.git
+cd de-slop-UI-Package/examples/demo-app
 npm install && npm run dev
 # Open the dev server, then in Claude Code:
 /refine src/app/page.tsx
@@ -67,8 +69,8 @@ The demo app is intentionally seeded with the worst patterns (icon boxes, glass,
 
 ```bash
 # In Claude Code:
-/plugin marketplace add omarrns/polished-ui
-/plugin install polished-ui@polished-ui
+/plugin marketplace add omarrns/de-slop-UI-Package
+/plugin install de-slop-UI-Package@de-slop-UI-Package
 ```
 
 The plugin marketplace handles installation, updates, and skill scoping for you.
@@ -76,8 +78,8 @@ The plugin marketplace handles installation, updates, and skill scoping for you.
 ### Option 2 — Clone and link
 
 ```bash
-git clone https://github.com/omarrns/polished-ui.git
-cd polished-ui
+git clone https://github.com/omarrns/de-slop-UI-Package.git
+cd de-slop-UI-Package
 ./install.sh
 ```
 

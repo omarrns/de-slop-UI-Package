@@ -1,13 +1,13 @@
 {
-  "name": "polished-ui",
+  "name": "de-slop-UI-Package",
   "version": "0.1.0",
   "description": "Claude Code skills that strip the AI tells out of AI-generated UI and copy.",
   "author": {
     "name": "Omar Nasser",
     "url": "https://github.com/omarrns"
   },
-  "homepage": "https://github.com/omarrns/polished-ui",
-  "repository": "https://github.com/omarrns/polished-ui",
+  "homepage": "https://github.com/omarrns/de-slop-UI-Package",
+  "repository": "https://github.com/omarrns/de-slop-UI-Package",
   "license": "MIT",
   "keywords": [
     "claude-code",

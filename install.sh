@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# polished-ui installer — symlinks (or copies) skills into ~/.claude/skills/
+# de-slop-UI-Package installer — symlinks (or copies) skills into ~/.claude/skills/
 # Usage:
 #   ./install.sh                  # interactive: pick which skills
 #   ./install.sh --all            # install everything
@@ -60,7 +60,7 @@ if [[ "${INSTALL_ALL}" == true ]]; then
   SELECTED=("${AVAILABLE[@]}")
 elif [[ ${#SELECTED[@]} -eq 0 ]]; then
   # Interactive picker
-  echo "polished-ui — select skills to install"
+  echo "de-slop-UI-Package — select skills to install"
   echo "Mode: ${MODE} (use --copy to hard-copy instead)"
   echo
   for i in "${!AVAILABLE[@]}"; do
