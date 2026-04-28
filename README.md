@@ -47,6 +47,8 @@ The skills here remove those tells. None of them are stylistic — they're all t
 
 The full thesis: [`docs/philosophy.md`](./docs/philosophy.md).
 
+A worked example of an anti-slop design language doc — Linear-inspired, monochrome, with an explicit anti-pattern list — lives at [`DESIGN.md`](./DESIGN.md). Use it as a reference when writing your own project's design rules.
+
 ---
 
 ## Quick demo
