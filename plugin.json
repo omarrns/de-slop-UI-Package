@@ -1,0 +1,31 @@
+{
+  "name": "polished-ui",
+  "version": "0.1.0",
+  "description": "Claude Code skills that strip the AI tells out of AI-generated UI and copy.",
+  "author": {
+    "name": "Omar Nasser",
+    "url": "https://github.com/omarrns"
+  },
+  "homepage": "https://github.com/omarrns/polished-ui",
+  "repository": "https://github.com/omarrns/polished-ui",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "ui",
+    "design",
+    "nextjs",
+    "tailwind",
+    "ai",
+    "devibe"
+  ],
+  "skills": [
+    "skills/refine",
+    "skills/apple-ui",
+    "skills/apple-design",
+    "skills/devibe",
+    "skills/front-end-auditor",
+    "skills/motion-port",
+    "skills/humanize"
+  ]
+}

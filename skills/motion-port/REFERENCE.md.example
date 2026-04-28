@@ -1,0 +1,39 @@
+# REFERENCE.md
+
+This file tells `motion-port` which files in your reference implementation to read first when porting the polish layer into a new project.
+
+## How to use
+
+1. Copy this file to the root of the project you want to port _from_ (your reference implementation), and rename it `REFERENCE.md`.
+2. Edit the list below to point at the canonical files in your reference repo.
+3. In the project you want to port _to_, run `/motion-port --reference /path/to/reference-repo`. The skill will read `REFERENCE.md` from that path and use it to guide the port.
+
+Alternatively, if your target project is the same repo as your reference (you are refining in place), drop a `REFERENCE.md` at the target's root and run `/motion-port` with no flags.
+
+## File list (replace these with your actual paths)
+
+The five files below are the typical surface area of the polish layer. Yours may be named differently; list whatever the equivalents are in your repo.
+
+```
+src/components/app-shell.tsx          # ⌘B shortcut, localStorage persistence, collapsed state wiring
+src/components/sidebar-nav.tsx        # motion.aside width spring, LayoutGroup + layoutId active pill, collapsed icon-only content
+src/components/command-palette.tsx    # AnimatePresence + PANEL_SPRING, hand-rolled filter, rAF focus defer, caret slide
+src/components/theme-toggle.tsx       # rotate+scale crossfade
+src/components/command-palette-button.tsx  # dispatches <slug>:open-palette event
+```
+
+## Optional — palette and tokens
+
+If you want the port to mirror your reference's color palette and design tokens (instead of preserving the target project's tokens), add these:
+
+```
+src/app/globals.css                   # @theme blocks, color tokens, font tokens
+```
+
+And in your `/motion-port` invocation, opt into the palette/radius/font extras when prompted.
+
+## Notes
+
+- The skill reads each file you list. Keep this file short — five to seven entries is plenty.
+- If a file moves, update this file. Stale paths cause the skill to fall back to its embedded samples (Mode B), which is fine but loses the token-mirroring benefit.
+- This file is your contract with the skill. Treat it like an interface definition.

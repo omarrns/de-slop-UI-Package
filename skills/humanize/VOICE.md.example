@@ -1,0 +1,115 @@
+# VOICE.md
+
+This file defines the voice the `humanize` skill should match when rewriting drafts. Copy this template to your project root, rename it `VOICE.md`, and fill in the sections below for your own voice.
+
+The skill always runs the generic AI-tell audit (em-dashes, corporate verbs, "not just X but Y" — see SKILL.md for the full table). What this file controls is the _positive_ side: what the rewrite should sound like, not just what it shouldn't.
+
+If a section is missing or empty, the skill falls back to its generic directness rules. So you can fill in only the parts that matter.
+
+---
+
+## Identity
+
+One or two sentences naming who is writing and what they do. The skill uses this to decide on subject-line tone, signature style, and whether achievements should be claimed plainly or hedged.
+
+> Example:
+> Founder of Acme Inc., a data-pipeline tool for B2B SaaS. Background: 10 years as a backend engineer at $LARGE_COMPANY. Writes from a builder's perspective, not a marketer's.
+
+---
+
+## Core voice rules
+
+### DO
+
+List the active verbs, structural patterns, and tonal qualities the rewrite _should_ use. Be specific.
+
+> Example:
+>
+> - Active verbs: built, shipped, grew, eliminated, launched, wrote
+> - Metric first, then what was built (not the other way around)
+> - Name the system, not the category: "Built [PRODUCT_NAME]" not "developed an AI-powered platform"
+> - Conversational, no informalities (no "hey!", no "tbh")
+> - Short sentences. If a sentence has two clauses, break it.
+
+### DO NOT
+
+List anything specific to your voice that goes beyond the generic AI-tell audit.
+
+> Example:
+>
+> - No em-dashes (already covered by the audit, but worth restating)
+> - No "I'm passionate about" — show passion through what was built
+> - No three-adjective intros ("scrappy, technical, customer-obsessed founder…")
+> - No performative confidence ("AI-native not AI-curious")
+
+---
+
+## Banned phrases
+
+Specific phrases or words that should never appear in your voice, beyond the generic audit list. Useful for catching personal tics.
+
+> Example:
+>
+> - "at the intersection of"
+> - "I hope this email finds you well"
+> - "circling back"
+> - "leveraged" (use "built with" or "used")
+
+---
+
+## Sample sentences (tone calibration)
+
+Paste 5–10 sentences you've written that perfectly capture your voice. The skill reads these to calibrate. More signal here = better matching.
+
+> Example (replace with your own — these are placeholders showing the _shape_):
+>
+> - "I built [PRODUCT] to solve the [PROBLEM] we had at my last company. It now [OUTCOME WITH NUMBER]."
+> - "[PRIOR_COMPANY] was where I learned that [CATEGORY] tools all sound the same. [CURRENT_PRODUCT] is my answer to that."
+> - "If you're hiring, my last shipped thing is at [URL]. If you're not, point me to whoever's drowning in this problem."
+
+---
+
+## Content-type adaptations
+
+Different content types need different shapes. Define the ones that matter for you. The skill matches the input to the closest section.
+
+### Cold email
+
+> Example:
+>
+> - 3–4 bullets max, not 5+. Merge related points.
+> - One binary ask at the end: "If you're the right person, let's chat. If not, point me to whoever is."
+> - Warm sign-off ("Hope to hear back" over just a name).
+> - Subject line: short, specific, ends with a question mark only when it's actually a question.
+
+### Landing page / bio
+
+> Example:
+>
+> - Lead with the hero (the thing you're best known for) in the first third.
+> - Positioning thesis in one sentence.
+> - No three-adjective intros.
+
+### Resume bullets
+
+> Example:
+>
+> - Metric first: "Generated 400K+ impressions and 50+ enterprise leads"
+> - Named the system, not the category: "Built [PRODUCT_NAME]" not "developed an AI-powered content platform"
+> - Active verb only — no "was responsible for" or "contributed to"
+
+### LinkedIn / social
+
+> Example:
+>
+> - No "Thrilled to announce"
+> - Start in the middle of the story, not with context-setting
+> - Conversational asides are fine ("like all the time", "genuinely love this")
+
+---
+
+## Notes
+
+- Keep this file under 200 lines. The skill reads the whole thing every run; longer files dilute signal.
+- Update it when you notice a rewrite missed your voice. The fix is usually adding one sample sentence or one banned phrase.
+- This file is a contract with the skill. Treat it like a style guide, not a wishlist.
